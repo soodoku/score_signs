@@ -1,0 +1,9 @@
+Pairwise CJE public-sample reanalysis
+
+Base labeled responses: 480
+Pointwise Pearson r: 0.390
+Pointwise Spearman rho: 0.446
+All-pairs non-tie accuracy: 0.736
+All-pairs tie-aware concordance index: 0.641
+Same-prompt non-tie accuracy: 0.846
+Same-prompt tie rate: 0.469
